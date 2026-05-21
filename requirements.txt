@@ -1,0 +1,29 @@
+# =============================================================================
+# Volt – Python Dependencies
+# =============================================================================
+# Cross-platform (Windows · macOS · Linux) and tested on Python 3.10 – 3.12.
+#
+# Install into an active virtual environment with:
+#   pip install -r requirements.txt
+#
+# All packages are pinned to a minimum compatible version (>=) rather than
+# an exact pin (==) so that `pip` can resolve transitive dependencies without
+# conflicts, while still guaranteeing a known-good baseline.
+# =============================================================================
+
+# --- GUI Framework -----------------------------------------------------------
+# PyQt6: Python bindings for Qt 6. Provides QApplication, QThread, signals /
+# slots, widgets, and the main event loop that drives Volt's UI layer.
+PyQt6>=6.6.0
+
+# --- Computer Vision ---------------------------------------------------------
+# opencv-python: OpenCV headless build (no Qt bundled, avoids symbol clashes
+# with PyQt6). Used by GestureWorker to open the webcam, capture frames, and
+# perform any pre-processing before MediaPipe ingestion.
+opencv-python>=4.9.0.80
+
+# --- Gesture Recognition -----------------------------------------------------
+# mediapipe: Google's on-device ML framework. Supplies the hand-landmark and
+# gesture-recognition pipelines consumed by GestureWorker to emit
+# gesture_detected signals.
+mediapipe>=0.10.9
