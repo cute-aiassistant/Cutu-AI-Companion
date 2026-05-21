@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volt - AI Desktop Companion</title>
+    <style>
+        :root {
+            --bg-color: #0d1117;
+            --card-bg: #161b22;
+            --accent-color: #58a6ff;
+            --text-main: #c9d1d9;
+            --text-muted: #8b949e;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 600px;
+            padding: 40px 20px;
+        }
+
+        .bot-eyes {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-bottom: 20px;
+        }
+
+        .eye {
+            width: 40px;
+            height: 50px;
+            background-color: var(--accent-color);
+            border-radius: 12px;
+            animation: blink 4s infinite;
+        }
+
+        @keyframes blink {
+            0%, 90%, 100% { transform: scaleY(1); }
+            95% { transform: scaleY(0.1); }
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin: 10px 0;
+            color: #ffffff;
+            letter-spacing: 1px;
+        }
+
+        p {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            line-height: 1.6;
+        }
+
+        .features {
+            background-color: var(--card-bg);
+            border: 1px solid #30363d;
+            border-radius: 12px;
+            padding: 20px;
+            margin: 30px 0;
+            text-align: left;
+        }
+
+        .features h3 {
+            margin-top: 0;
+            color: #ffffff;
+        }
+
+        .features ul {
+            padding-left: 20px;
+            margin-bottom: 0;
+        }
+
+        .features li {
+            margin: 10px 0;
+            color: var(--text-main);
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #238636;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 12px 24px;
+            font-weight: 600;
+            border-radius: 6px;
+            transition: background 0.2s;
+        }
+
+        .btn:hover {
+            background-color: #2ea043;
+        }
+
+        .footer {
+            margin-top: 40px;
+            font-size: 0.85rem;
+            color: #8b949e;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Animated CSS Emo-Bot Eyes -->
+        <div class="bot-eyes">
+            <div class="eye"></div>
+            <div class="eye"></div>
+        </div>
+
+        <h1>Volt AI Companion</h1>
+        <p>A smart, reactive desktop overlay built with Python, PyQt6, and MediaPipe Computer Vision.</p>
+
+        <div class="features">
+            <h3>✨ Core Features</h3>
+            <ul>
+                <li><strong>Always-on-Top Overlay:</strong> A minimalist desktop character with expressive, animated eyes.</li>
+                <li><strong>Gesture Control:</strong> Reacts dynamically in real-time to your movements (Wave, Thumbs Up).</li>
+                <li><strong>Defensive Matrix:</strong> Switches to a 'scared' state when a hand-gun gesture is detected.</li>
+                <li><strong>Autonomous Idle Mode:</strong> Performs life-like blinking and micro-movements when left alone.</li>
+                <li><strong>Integrated Clock:</strong> A sleek time tracker built seamlessly into the interface.</li>
+            </ul>
+        </div>
+
+        <!-- This button links back to your main repository page for downloads -->
+        <a href="./" class="btn">View Source Code & Setup Guide</a>
+
+        <div class="footer">
+            Powered by Python & GitHub Pages
+        </div>
+    </div>
+
+</body>
+</html>
